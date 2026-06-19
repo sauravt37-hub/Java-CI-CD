@@ -30,6 +30,8 @@ sem-version format like `v*.*.*`.
 To create a new release using a specific tag, navigate to your GitHub repository. Go to tags -> create new release ->
 publish the release.
 
+added this line
+
 ### Prepare the production server
 
 1. Connect to your server
